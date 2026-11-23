@@ -1,0 +1,23 @@
+{
+  "mode": "weekly",
+  "key": "2026-W48",
+  "items": [],
+  "quiet": [
+    {
+      "label": "《政治与法律》2026年第11期",
+      "link": "http://iolaw.cssn.cn/fxyjdt/202611/t20261109_6077215.shtml",
+      "reason": "empty"
+    },
+    {
+      "label": "《China Legal Science》2026年第6期",
+      "link": "https://clsjp.chinalaw.org.cn/portal/list/index.html?id=1950",
+      "reason": "empty"
+    }
+  ],
+  "failures": [
+    {
+      "text": "公开新闻没有整理完成。目录页上的论文仍然列在上面。",
+      "link": ""
+    }
+  ]
+}
