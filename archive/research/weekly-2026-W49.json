@@ -1,0 +1,12 @@
+{
+  "mode": "weekly",
+  "key": "2026-W49",
+  "items": [],
+  "quiet": [],
+  "failures": [
+    {
+      "text": "中国法学杂志社没有打开。",
+      "link": "https://clsjp.chinalaw.org.cn/"
+    }
+  ]
+}
